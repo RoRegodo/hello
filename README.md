@@ -1,1 +1,2 @@
 # hello
+cout "Hello world";
